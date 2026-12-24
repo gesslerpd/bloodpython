@@ -1,0 +1,20 @@
+[project]
+name = "bloodpython"
+version = "0.0.0"
+description = "A toolkit for building Python extensions written in Blood"
+readme = "README.md"
+authors = [
+    { name = "Peter Gessler", email = "gesslerpd@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["uv-build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
