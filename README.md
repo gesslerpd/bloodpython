@@ -41,6 +41,7 @@ pub fn add(a: i64, b: i64) -> i64 { a + b }
 ```python
 from my_pkg import _native
 
+
 def add(a: int, b: int) -> int:
     return _native.add(a, b)
 ```
