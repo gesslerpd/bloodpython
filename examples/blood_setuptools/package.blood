@@ -1,0 +1,4 @@
+Package {
+    name: "blood_setuptools"
+    ffi: Ffi { symbols: ["*"] }
+}

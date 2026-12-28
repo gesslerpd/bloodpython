@@ -1,1 +1,1 @@
-"""A toolkit for building Python extensions written in Blood."""
+"""Build Python extensions from Blood (use Hatchling or Setuptools integration in pyproject)."""

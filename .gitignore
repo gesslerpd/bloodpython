@@ -11,3 +11,6 @@ wheels/
 
 # uv
 uv.lock
+
+# bloodpython build artifacts
+.bloodpython/

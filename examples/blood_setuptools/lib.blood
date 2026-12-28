@@ -1,0 +1,17 @@
+@export("add")
+pub fn add(a: i64, b: i64) -> i64 {
+    a + b
+}
+
+@export("sum_u8")
+pub fn sum_u8(data: [u8]) -> u64 {
+    let total: u64 = 0
+    for b in data {
+        total += b.to_u64()
+    }
+    total
+}
+
+test "add works" {
+    assert add(19, 23) == 42
+}

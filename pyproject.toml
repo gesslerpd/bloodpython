@@ -1,13 +1,37 @@
 [project]
 name = "bloodpython"
-version = "0.0.0"
+version = "0.1.0"
 description = "A toolkit for building Python extensions written in Blood"
 readme = "README.md"
+keywords = [
+    "blood",
+    "blood-lang",
+    "python-extension",
+    "extension-module",
+    "ffi",
+    "hatchling",
+    "setuptools",
+    "build-backend",
+    "abi3",
+]
 authors = [
     { name = "Peter Gessler", email = "gesslerpd@users.noreply.github.com" }
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = []
+
+[project.entry-points.hatch]
+bloodpython = "bloodpython._hatch"
+
+[project.entry-points."setuptools.finalize_distribution_options"]
+bloodpython = "bloodpython._setuptools:finalize_distribution_options"
+
+[project.urls]
+Homepage = "https://github.com/gesslerpd/bloodpython"
+Repository = "https://github.com/gesslerpd/bloodpython"
+Documentation = "https://github.com/gesslerpd/bloodpython/blob/main/README.md"
+Issues = "https://github.com/gesslerpd/bloodpython/issues"
+Changelog = "https://github.com/gesslerpd/bloodpython/releases"
 
 [build-system]
 requires = ["uv-build>=0.14.0,<0.15.0"]
@@ -15,6 +39,12 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "hatchling>=1.25",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
+    "setuptools>=75",
 ]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

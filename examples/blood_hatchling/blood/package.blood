@@ -1,0 +1,4 @@
+Package {
+    name: "blood_hatchling"
+    ffi: Ffi { symbols: ["*"] }
+}

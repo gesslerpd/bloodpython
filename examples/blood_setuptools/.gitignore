@@ -1,0 +1,6 @@
+.bloodpython/
+build/
+*.egg-info/
+src/blood_setuptools/_native*.so
+src/blood_setuptools/_native*.pyd
+src/blood_setuptools/_native.pyi

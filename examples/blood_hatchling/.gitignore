@@ -1,0 +1,4 @@
+.bloodpython/
+src/blood_hatchling/_native*.so
+src/blood_hatchling/_native*.pyd
+src/blood_hatchling/_native.pyi

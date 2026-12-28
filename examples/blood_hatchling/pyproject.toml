@@ -1,0 +1,10 @@
+[project]
+name = "blood-hatchling"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["hatchling>=1.25", "bloodpython"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.hooks.bloodpython]
